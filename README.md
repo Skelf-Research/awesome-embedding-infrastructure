@@ -52,7 +52,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Faiss](https://github.com/facebookresearch/faiss) - Library from Meta for efficient similarity search and clustering of dense vectors, on CPU and GPU.
 - [hnswlib](https://github.com/nmslib/hnswlib) - Header-only C++ library with Python bindings for approximate nearest neighbour search with HNSW graphs.
 - [LanceDB](https://github.com/lancedb/lancedb) - Embedded retrieval library built on the Lance columnar format, with vector and full-text search.
-- [Memista](https://github.com/Skelf-Research/memista) - Rust vector search library and REST service that stores metadata in SQLite and vectors in USearch (maintained by the list authors).
+- [Memista](https://github.com/Skelf-Research/memista) - Experimental Rust vector search library and REST service that stores metadata in SQLite and vectors in USearch; index dimensions are not yet configurable (maintained by the list authors).
 - [sqlite-vec](https://github.com/asg017/sqlite-vec) - SQLite extension for storing and searching vectors.
 - [USearch](https://github.com/unum-cloud/usearch) - Single-file vector search engine library with bindings for many languages.
 
