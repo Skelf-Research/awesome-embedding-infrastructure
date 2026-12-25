@@ -61,6 +61,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 ## Vector databases
 
 - [Chroma](https://github.com/chroma-core/chroma) - Open source search database for AI applications that stores embeddings with documents and metadata.
+- [Milvus](https://github.com/milvus-io/milvus) - Distributed vector database for approximate nearest neighbour search at large scale.
 - [pgvector](https://github.com/pgvector/pgvector) - PostgreSQL extension for storing vectors and running exact and approximate nearest neighbour search (PostgreSQL License).
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector database and search engine written in Rust, with filtering and a REST and gRPC API.
 - [Weaviate](https://github.com/weaviate/weaviate) - Vector database that stores objects together with their vectors and supports hybrid search (BSD-3-Clause).
