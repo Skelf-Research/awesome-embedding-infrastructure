@@ -30,6 +30,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 - [FastEmbed](https://github.com/qdrant/fastembed) - Python library from Qdrant that runs embedding models on ONNX Runtime without PyTorch.
 - [fastembed-rs](https://github.com/Anush008/fastembed-rs) - Rust library for generating embeddings and reranking locally with ONNX models.
+- [Optimum](https://github.com/huggingface/optimum) - Python library from Hugging Face that exports and optimizes Transformers and Sentence Transformers models for faster inference.
 - [Sentence Transformers](https://github.com/huggingface/sentence-transformers) - Python library for computing, training and fine-tuning embedding and reranker models.
 - [Transformers.js](https://github.com/huggingface/transformers.js) - JavaScript library from Hugging Face that runs embedding and other Transformer models in the browser.
 
