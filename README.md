@@ -57,6 +57,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Memista](https://github.com/Skelf-Research/memista) - Experimental Rust vector search library and REST service that stores metadata in SQLite and vectors in USearch; index dimensions are not yet configurable (maintained by the list authors).
 - [sqlite-vec](https://github.com/asg017/sqlite-vec) - SQLite extension for storing and searching vectors.
 - [USearch](https://github.com/unum-cloud/usearch) - Single-file vector search engine library with bindings for many languages.
+- [Voyager](https://github.com/spotify/voyager) - Spotify's approximate nearest neighbour search library for Python and Java.
 
 ## Vector databases
 
